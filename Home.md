@@ -1,1 +1,3 @@
-Welcome to the excel-parser wiki!
+Универсальный парсер excel-файлов. Распознает различные структуры документов. Записывает данные в указанные таблицы баз данных.
+
+[Основные характеристики](https://github.com/DmitryChiginev/excel-parser/wiki/1.-%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5)
